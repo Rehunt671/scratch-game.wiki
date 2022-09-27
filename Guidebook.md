@@ -1,1 +1,1 @@
-Welcome to the First year fight game guidebook.
+Welcome to the first year fight game guidebook.
